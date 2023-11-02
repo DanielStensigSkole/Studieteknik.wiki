@@ -1,7 +1,7 @@
-# Studieteknik  
-### Målpind  
+#Studieteknik  
+###Målpind  
 [Se målpind](https://github.com/DanielStensigSkole/Studieteknik/wiki/M%C3%A5lpinde)  
-### Markdown: [Tutorial](https://www.markdowntutorial.com/)  
+###Markdown: [Tutorial](https://www.markdowntutorial.com/)  
 * [Italics and Bold](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Italic%20and%20Bold%20Markdown.PNG)
 * [Headers](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Headers%20Markdown.png)
 * [Links](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Links%20Markdown.png)

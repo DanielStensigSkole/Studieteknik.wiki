@@ -1,1 +1,12 @@
-.
+# Studieteknik  
+### Målpind  
+[Se målpind](https://github.com/DanielStensigSkole/Studieteknik/wiki/M%C3%A5lpinde)  
+### Markdown: [Tutorial](https://www.markdowntutorial.com/)  
+* [Italics and Bold](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Italic%20and%20Bold%20Markdown.PNG)
+* [Headers](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Headers%20Markdown.png)
+* [Links](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Links%20Markdown.png)
+* [Images](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Images%20Markdown.png)
+* [Blockquotes](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Blockquotes%20Markdown.png)
+* [Lists](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Lists%20Markdown.png)
+* [Paragraph](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Paragraphs%20Markdown.png)
+* [Congratulations](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Congratulations%20Markdown.png)

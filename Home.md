@@ -12,3 +12,5 @@
 * [Congratulations](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/Congratulations%2[0Markdown.png)
 
 [My board](https://github.com/users/DanielStensigSkole/projects/1)
+
+Softwareudviklingsmodel:

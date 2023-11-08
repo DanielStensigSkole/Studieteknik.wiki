@@ -17,7 +17,7 @@ Softwareudviklingsmodel:
 
 * Øvelse 1
   * Vandfald
-  * Vandfald
+  * Agile
   * Agile
 * Øvelse 2
   * Agile lean indebærer at bruge Agile-metoder til at håndtere projekters dynamiske karakter og Lean-metoder til at minimere spild og forbedre processer. 

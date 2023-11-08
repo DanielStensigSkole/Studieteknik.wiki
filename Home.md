@@ -14,3 +14,15 @@
 [My board](https://github.com/users/DanielStensigSkole/projects/1)
 
 Softwareudviklingsmodel:
+
+* Øvelse 1
+ * Vandfald
+ * Vandfald
+ * Agile
+* Øvelse 2
+ * Agile lean indebærer at bruge Agile-metoder til at håndtere projekters dynamiske karakter og Lean-metoder til at minimere spild og forbedre processer. 
+ * Agile Crystal er 
+
+´´´fix
+Forsøg
+´´´

@@ -29,3 +29,6 @@ Softwareudviklingsmodel:
 
 ### Wireframe
 [Wire Frame](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/UI/Wireframe.jpg)
+
+### Mockup V1
+[Mockup](https://www.figma.com/proto/U1T6mKs2nW6YFYvaLIpgRf/Mockup-TEC-System?type=design&node-id=1-7&t=HrSCLWcRGgEPYQ68-1&scaling=scale-down&page-id=0%3A1&mode=design)

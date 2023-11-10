@@ -26,3 +26,6 @@ Softwareudviklingsmodel:
 
 ### Use Case
 [Use Case](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/UI/Use%20Case%20Med%20Beskrivelse.png)
+
+### Wireframe
+[Wire Frame](https://github.com/DanielStensigSkole/Studieteknik/blob/main/Markdown%20Tutorial/UI/Wireframe.jpg)

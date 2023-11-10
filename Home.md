@@ -23,3 +23,5 @@ Softwareudviklingsmodel:
   * Agile lean indebærer at bruge Agile-metoder til at håndtere projekters dynamiske karakter og Lean-metoder til at minimere spild og forbedre processer. 
   * Crystal: Crystal-metoden har flere varianter (som Crystal Clear, Crystal Orange osv.) og tilpasser sig projektets kompleksitet. Det fokuserer på samarbejde, kommunikation og mennesker i udviklingsprocessen.
   * Ja. Scrum, Kanban, DSDM, FDD. 
+
+### Use Case
